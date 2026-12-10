@@ -1,4 +1,6 @@
 {
+  // Temporarily disable Renovate due to a Terraform-related security incident.
+  enabled: false,
   extends: ["config:recommended"],
   automerge: true,
   labels: ["renovate"],
